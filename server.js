@@ -2,8 +2,6 @@
 const http = require('http');
 
 const server = http.createServer(async (req, res) => {
-
-    // Разрешаем запросы от Live Server
     res.setHeader('Access-Control-Allow-Origin', '*');
     res.setHeader('Content-Type', 'application/json; charset=utf-8');
 
