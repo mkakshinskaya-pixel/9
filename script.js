@@ -24,7 +24,7 @@ async function getCurrencyRates() {
     const currencyBlock = document.getElementById("currency");
 
     try {
-        const response = await fetch('https://belarusbank-currency-api.onrender.com/api/currency');
+        const response = await fetch('https://belarusbank-currency-api.onrender.com');
 
         if (!response.ok) {
             throw new Error("Ошибка получения данных");
