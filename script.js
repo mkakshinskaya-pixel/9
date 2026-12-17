@@ -27,12 +27,12 @@ async function getCurrencyRates() {
         const response = await fetch('https://belarusbank-currency-api.onrender.com/api/currency');
 
         if (!response.ok) {
-            throw new Error("Ошибка получения данных");
+            throw new Error("ошибка получения данных");
         }
 
         const data = await response.json();
 
-        console.log("Курсы валют Беларусбанка:");
+        console.log("курсы валют от Беларусбанка:");
         console.log(data);
 
         currencyBlock.innerHTML = "";
@@ -41,7 +41,7 @@ async function getCurrencyRates() {
             const item = document.createElement("div");
 
             const title = document.createElement("h3");
-            title.textContent = branch.name || "Отделение Беларусбанка";
+            title.textContent = branch.name || "отделение Беларусбанка";
 
             const rates = document.createElement("p");
 
@@ -55,8 +55,8 @@ async function getCurrencyRates() {
         });
 
     } catch (error) {
-        console.error("Ошибка запроса:", error);
-        currencyBlock.textContent = "Не удалось загрузить курсы валют.";
+        console.error("ошибка запроса:", error);
+        currencyBlock.textContent = "не удалось загрузить курсы валют";
     }
 }
 
